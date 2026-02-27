@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- ✅ RESPONSIVE SA PHONE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Remar Marabi | Portfolio</title>
+
+    <!-- ✅ LINK PREVIEW IMAGE (IMPORTANT) -->
+    <meta property="og:title" content="Remar Marabi - Portfolio">
+    <meta property="og:description" content="Future IT Specialist | Web Developer | Technology Enthusiast">
+    <meta property="og:image" content="https://remarmarabi.github.io/remar.jpg">
+    <meta property="og:type" content="website">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+        }
+
+        .header {
+            padding: 15px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        .header button {
+            padding: 12px 18px;
+            margin: 6px;
+            border: none;
+            border-radius: 25px;
+            background: #1f4068;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .header button:hover {
+            background: #00a8ff;
+        }
+
+        .box {
+            width: 90%;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            background: rgba(0,0,0,0.4);
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.6);
+        }
+
+        img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            border: 4px solid #00a8ff;
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 28px;
+        }
+
+        h2 {
+            font-size: 22px;
+        }
+
+        p, li {
+            font-size: 16px;
+        }
+
+        .content {
+            display: none;
+            text-align: left;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        a {
+            color: #00a8ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <button onclick="showSection('personal')">Personal</button>
+        <button onclick="showSection('objective')">Objective</button>
+        <button onclick="showSection('skills')">Skills</button>
+        <button onclick="showSection('projects')">Projects</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </div>
+
+    <!-- HOME -->
+    <div class="box" id="homeBox">
+        <img src="remar.jpg" alt="Remar Marabi">
+        <h1>Remar Marabi</h1>
+        <p>Future IT Specialist | Web Developer | Technology Enthusiast</p>
+    </div>
+
+    <!-- PERSONAL -->
+    <div class="box content" id="personal">
+        <h2>Personal Information</h2>
+        <p><b>Name:</b> Remar Marabi</p>
+        <p><b>Course:</b> BSIT</p>
+        <p><b>Year:</b> 3rd Year</p>
+        <p><b>Location:</b> Philippines</p>
+    </div>
+
+    <!-- OBJECTIVE -->
+    <div class="box content" id="objective">
+        <h2>Career Objective</h2>
+        <p>
+            To become a skilled IT professional specializing in web and software development,
+            continuously improving my technical skills and contributing to innovative projects.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="box content" id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>PHP & MySQL</li>
+            <li>Hardware Troubleshooting</li>
+            <li>Basic Networking</li>
+        </ul>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="box content" id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Student Information System</li>
+            <li>Barangay Record System</li>
+            <li>E-Commerce Website</li>
+            <li>Personal Portfolio</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="box content" id="contact">
+        <h2>Contact Information</h2>
+        <p><b>Email:</b> remarmarabi@gmail.com</p>
+        <p><b>Phone:</b> 09636467870</p>
+        <p><b>Facebook:</b> 
+            <a href="https://www.facebook.com/mar.kagami10" target="_blank">
+                Visit My Facebook
+            </a>
+        </p>
+        <p><b>GitHub:</b> 
+            <a href="https://github.com/remarmarabi" target="_blank">
+                Visit My GitHub
+            </a>
+        </p>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            document.getElementById("homeBox").style.display = "none";
+
+            var sections = document.getElementsByClassName("content");
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].style.display = "none";
+            }
+
+            document.getElementById(sectionId).style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
